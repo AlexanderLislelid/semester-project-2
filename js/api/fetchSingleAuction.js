@@ -67,6 +67,7 @@ async function fetchAndRenderListing() {
     const createdAt = document.createElement("p");
 
     sellerAvatar.src = listing.seller.avatar.url;
+    sellerAvatar.alt = listing.seller.avatar.alt;
     sellerAvatar.className = "rounded-full h-15 w-15";
 
     sellerName.textContent = listing.seller.name;
