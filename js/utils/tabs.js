@@ -9,10 +9,10 @@ export function showTabs() {
 
   tabs.forEach((tab) => {
     tab.addEventListener("click", () => {
-      tabs.forEach((t) => t.classList.remove("border-b-2", "border-teal-600"));
+      tabs.forEach((t) => t.classList.remove("border-b-2", "border-primary"));
       content.forEach((c) => c.classList.add("hidden"));
 
-      tab.classList.add("border-b-2", "border-teal-600");
+      tab.classList.add("border-b-2", "border-primary");
       document.getElementById(tab.dataset.tab).classList.remove("hidden");
     });
   });

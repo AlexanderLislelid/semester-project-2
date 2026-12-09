@@ -29,7 +29,7 @@ export function renderListingCard(listings) {
       icon.className = "fa-regular fa-coins mr-1 text-lg";
 
       bidAmount.className =
-        "font-semibold text-lg text-teal-600 flex items-center gap-1";
+        "font-semibold text-lg text-primary flex items-center gap-1";
       bidAmount.append(
         icon,
         String(listing.bids[listing.bids.length - 1].amount),
@@ -57,7 +57,7 @@ export function renderListingCard(listings) {
     if (diffMs <= 0) {
       timer.innerHTML = `<div class="text-sm rounded-md  py-1 px-2 absolute top-2 right-2 bg-dark-bg text-white">${formattedCountdown}</div>`;
     } else {
-      timer.innerHTML = `<div class="text-sm rounded-md py-1 px-2 absolute top-2 right-2 bg-teal-600/80 backdrop-blur-lg text-white flex items-center gap-1.5"><span class="size-1.5 rounded-full bg-white animate-pulse"></span>${formattedCountdown}</div>`;
+      timer.innerHTML = `<div class="text-sm rounded-md py-1 px-2 absolute top-2 right-2 bg-primary/80 backdrop-blur-lg text-white flex items-center gap-1.5"><span class="size-1.5 rounded-full bg-white animate-pulse"></span>${formattedCountdown}</div>`;
     }
 
     // classes

@@ -51,7 +51,7 @@ async function fetchAndRenderListing() {
 
       card.className =
         "flex items-center border-b border-edges justify-between py-2 px-4";
-      icon.className = "fa-regular fa-coins text-teal-600";
+      icon.className = "fa-regular fa-coins text-primary";
 
       amountDiv.append(icon, amount);
 

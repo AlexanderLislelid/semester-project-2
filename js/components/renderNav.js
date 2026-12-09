@@ -11,7 +11,7 @@ export function renderNav() {
           <p class="text-2xs text-gray-500 text-center">AUCTION HOUSE</p>
         </a>
       </div>
-      <button id="nav-mobile-toggle" class="bg-teal-600 px-4 py-3 text-white" aria-label="Toggle navigation menu" aria-expanded="false">
+      <button id="nav-mobile-toggle" class="bg-primary px-4 py-3 text-white" aria-label="Toggle navigation menu" aria-expanded="false">
         <i class="fa-solid fa-angle-down text-xl" aria-hidden="true"></i>
       </button>
     </nav>
@@ -78,12 +78,12 @@ export function renderNav() {
       <div id="desktop-dropdown-profile" class="border-b-edges flex items-center justify-between border-b px-6 py-4"></div>
       <ul>
         <li>
-          <a href="${BASE_PATH}/pages/profile.html" class="border-b-edges block border-b py-3 hover:border-l-8 hover:border-teal-600 hover:bg-gray-200">
+          <a href="${BASE_PATH}/pages/profile.html" class="border-b-edges block border-b py-3 hover:border-l-8 hover:border-primary hover:bg-gray-200">
             <i class="fa-regular fa-user mr-4 ml-6 text-xl" aria-hidden="true"></i>My Profile
           </a>
         </li>
         <li>
-          <a href="${BASE_PATH}/pages/edit-profile.html" class="border-b-edges block border-b py-3 hover:border-l-8 hover:border-teal-600 hover:bg-gray-200">
+          <a href="${BASE_PATH}/pages/edit-profile.html" class="border-b-edges block border-b py-3 hover:border-l-8 hover:border-primary hover:bg-gray-200">
             <i class="fa-regular fa-user-pen mr-4 ml-6 text-xl" aria-hidden="true"></i>Edit Profile
           </a>
         </li>   
@@ -108,11 +108,11 @@ export function renderNav() {
       const linkPath = new URL(link.href).pathname.replace(BASE_PATH, "");
       if (linkPath === currentPath) {
         if (link.closest("#nav-desktop")) {
-          link.classList.add("border-b-2", "border-teal-600", "bg-gray-100");
+          link.classList.add("border-b-2", "border-primary", "bg-gray-100");
         } else if (link.closest("#desktop-dropdown")) {
-          link.classList.add("border-l-8", "border-teal-600", "bg-gray-200");
+          link.classList.add("border-l-8", "border-primary", "bg-gray-200");
         } else {
-          link.classList.add("border-l-4", "border-teal-600", "bg-gray-100");
+          link.classList.add("border-l-4", "border-primary", "bg-gray-100");
         }
       }
     });

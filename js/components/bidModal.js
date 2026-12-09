@@ -18,7 +18,7 @@ export function showBidModal(listing) {
           <h2 class="max-w-56 truncate text-lg font-semibold">${listingTitle}</h2>
           <p class="text-text-secondary mt-1 text-sm">
             Current bid:
-            <span class="font-medium text-teal-600">
+            <span class="font-medium text-primary">
               ${highestBid > 0 ? `<i class="fa-regular fa-coins mr-1"></i>${highestBid}` : "No bids yet"}
             </span>
           </p>

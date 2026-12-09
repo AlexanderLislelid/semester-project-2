@@ -77,7 +77,7 @@ async function getUserProfile() {
     // credits
     creditsContainer.innerHTML = `<i class="fa-regular fa-coins text-teal-500 text-xl"></i>${credits}`;
     creditsContainerDesktop.className =
-      "px-2 py-4 border border-teal-600 bg-teal-600 text-white";
+      "px-2 py-4 border border-primary bg-primary text-white";
     creditsContainerDesktop.innerHTML = `<i class="fa-regular fa-coins mr-2"></i>${credits}`;
   } catch (error) {
     console.error(error);
@@ -126,7 +126,7 @@ if (!loadToken()) {
     window.location.pathname === `${BASE_PATH}/pages/profile.html` ||
     window.location.pathname === `${BASE_PATH}/pages/edit-profile.html`
   ) {
-    desktopBtn.classList.add("border-b-2", "border-teal-600", "bg-gray-100");
+    desktopBtn.classList.add("border-b-2", "border-primary", "bg-gray-100");
   }
   toggleDesktopMenu.addEventListener("click", () => {
     const isHidden = desktopMenu.classList.toggle("hidden");
@@ -155,7 +155,7 @@ if (!loadToken()) {
 
   loginBtn.textContent = "Login / Register";
   loginBtn.className =
-    "text-center mx-auto py-2 bg-teal-600 rounded-md px-5 text-white border border-edges cursor-pointer text-sm hover:bg-teal-700";
+    "text-center mx-auto py-2 bg-primary rounded-md px-5 text-white border border-edges cursor-pointer text-sm hover:bg-primary-hover";
 
   loginBtn.addEventListener("click", () => {
     window.location.href = `${BASE_PATH}/pages/login.html`;

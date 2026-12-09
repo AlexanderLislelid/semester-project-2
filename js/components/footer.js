@@ -10,7 +10,7 @@ function initFooter() {
             Every student's premier destination for rare and valuable
             collectibles. Trusted by students worldwide since 2026.
           </p>
-          <div class="flex gap-4 mt-10 text-teal-600 text-2xl">
+          <div class="flex gap-4 mt-10 text-primary text-2xl">
             <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"
               ><i class="fa-brands fa-facebook" aria-hidden="true"></i
             ></a>
@@ -46,7 +46,7 @@ function initFooter() {
         </div>
       </div>
       <div
-        class="mx-12 border-t border-teal-600 text-text-muted flex gap-4 justify-center sm:justify-end font-light"
+        class="mx-12 border-t border-primary text-text-muted flex gap-4 justify-center sm:justify-end font-light"
       >
         <a href="#" class="mt-6 hover:text-white">Terms</a>
         <a href="#" class="mt-6 hover:text-white">Privacy</a>
