@@ -13,6 +13,7 @@ const dynamicHealine = document.getElementById("filtered-headline");
 const newPostsBtn = document.getElementById("newest-filter");
 const oldPostsBtn = document.getElementById("oldest-filter");
 const endPostsBtn = document.getElementById("ending-soon-filter");
+
 let currentSort = "newest";
 
 let currentPage = 1;
