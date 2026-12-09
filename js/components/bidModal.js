@@ -23,7 +23,7 @@ export function showBidModal(listing) {
             </span>
           </p>
         </div>
-        <button id="bid-modal-close" class="text-text-secondary ml-6 text-xl cursor-pointer">
+        <button aria-label="Close" id="bid-modal-close" class="text-text-secondary ml-6 text-xl cursor-pointer">
           <i class="fa-solid fa-xmark"></i>
         </button>
       </div>
